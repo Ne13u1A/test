@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>汉诺塔递归求解</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>汉诺塔递归求解演示</h1>
+    <p>输入盘子数量，点击按钮生成完整移动步骤。</p>
+
+    <section class="controls">
+      <label for="diskCount">盘子数量：</label>
+      <input id="diskCount" type="number" min="1" max="12" value="3" />
+      <button id="solveBtn">开始求解</button>
+    </section>
+
+    <section class="summary" id="summary"></section>
+    <ol id="steps" class="steps"></ol>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
